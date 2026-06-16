@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-framework-python-lab"
+version = "0.1.0"
+description = "Python samples and lab exercises for Microsoft Agent Framework."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "agent-framework",
+]
+
+[tool.setuptools]
+py-modules = []
