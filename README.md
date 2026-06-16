@@ -48,6 +48,7 @@ az login
 | パス | 内容 |
 | --- | --- |
 | `samples/01-get-started/01_hello_agent.py` | Microsoft Foundry の OpenAI-compatible base URL を使う最小の console agent です。 |
+| `samples/02-terminal-compaction/terminal_compaction_chat.py` | Terminal で複数ターン会話し、履歴の切り詰めまたは要約によるコンパクト化を確認するサンプルです。 |
 
 実行方法は各サンプルフォルダーの README を参照してください。
 
