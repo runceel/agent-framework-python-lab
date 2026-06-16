@@ -8,10 +8,16 @@ python -m venv .venv
 python -m pip install -e .
 ```
 
-For future samples that use Azure services, sign in with the Azure CLI:
+Copy the example environment file and fill in only local values needed by the sample you run:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+For samples that use Microsoft Foundry, sign in with the Azure CLI:
 
 ```powershell
 az login
 ```
 
-Copy `.env.example` to `.env` only after a sample requires environment variables.
+The first console sample requires `FOUNDRY_OPENAI_BASE_URL` and `FOUNDRY_MODEL_DEPLOYMENT_NAME`.
