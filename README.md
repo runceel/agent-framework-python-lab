@@ -1,10 +1,10 @@
 # agent-framework-python-lab
 
-Python samples and lab exercises for Microsoft Agent Framework.
+Microsoft Agent Framework の Python サンプルとラボ演習用リポジトリです。
 
-## Repository layout
+## リポジトリ構成
 
-This repository is organized as a sample-first project. The `samples/` folder is intentionally empty until sample topics and structure are decided.
+このリポジトリは、サンプルを中心に育てていくプロジェクトとして構成されています。`samples/` フォルダーは、サンプルのトピックと構成が決まるまで意図的に空にしています。
 
 ```text
 .
@@ -17,18 +17,18 @@ This repository is organized as a sample-first project. The `samples/` folder is
 `-- tests/
 ```
 
-| Path | Purpose |
+| パス | 目的 |
 | --- | --- |
-| `samples/` | Empty workspace for samples to be added after their topics are decided. |
-| `docs/` | Setup and troubleshooting notes that apply across samples. |
-| `scripts/` | Maintenance scripts for validating sample structure and syntax. |
-| `tests/` | Lightweight smoke tests for sample behavior once examples are added. |
+| `samples/` | トピック決定後にサンプルを追加するための空の作業領域です。 |
+| `docs/` | 複数のサンプルに共通するセットアップ手順やトラブルシューティングを置きます。 |
+| `scripts/` | サンプル構成や構文を検証するためのメンテナンススクリプトを置きます。 |
+| `tests/` | 実行可能な例を追加した後、サンプルの挙動を軽量に確認するスモークテストを置きます。 |
 
-## Getting started
+## はじめかた
 
-1. Create and activate a Python virtual environment.
-2. Install the project dependencies.
-3. Add sample-specific environment variables only after a sample requires them.
+1. Python 仮想環境を作成して有効化します。
+2. プロジェクトの依存関係をインストールします。
+3. サンプル固有の環境変数は、そのサンプルで必要になってから追加します。
 
 ```powershell
 python -m venv .venv
@@ -36,15 +36,15 @@ python -m venv .venv
 python -m pip install -e .
 ```
 
-For future Azure-backed samples, authenticate explicitly before running them:
+今後 Azure を使うサンプルを実行する場合は、実行前に明示的に認証してください。
 
 ```powershell
 az login
 ```
 
-## Sample conventions
+## サンプル作成方針
 
-- Decide the sample topics and folder structure before adding files under `samples/`.
-- Put sample-only dependencies in PEP 723 inline script metadata when they are not shared by the repository.
-- Prefer explicit authentication in Azure samples so setup is easy to understand.
-- Keep secrets and local environment files out of source control.
+- `samples/` 配下にファイルを追加する前に、サンプルのトピックとフォルダー構成を決めます。
+- リポジトリ全体で共有しないサンプル専用の依存関係は、PEP 723 のインラインスクリプトメタデータに記述します。
+- Azure サンプルでは、セットアップを理解しやすくするために明示的な認証を優先します。
+- シークレットやローカル環境ファイルはソース管理に含めません。
