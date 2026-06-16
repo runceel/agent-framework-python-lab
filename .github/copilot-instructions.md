@@ -1,30 +1,30 @@
-# Copilot Instructions
+# Copilot 指示
 
-This repository contains Python samples built with Microsoft Agent Framework: https://github.com/microsoft/agent-framework. Keep changes small, explicit, and easy to iterate on.
+このリポジトリには、Microsoft Agent Framework で作成する Python サンプルを配置します: https://github.com/microsoft/agent-framework。変更は小さく、明示的で、反復しやすい形にしてください。
 
-## General guidelines
+## 全体方針
 
-- Prefer simple, readable Python over clever abstractions.
-- Preserve existing behavior unless the task explicitly asks for a change.
-- Use type hints for new public functions, classes, and methods.
-- Keep examples and sample code runnable from a clean checkout.
-- Do not commit secrets, credentials, local environment files, or generated cache files.
+- 巧妙な抽象化よりも、シンプルで読みやすい Python を優先します。
+- タスクで明示的に変更を求められていない限り、既存の挙動を維持します。
+- 新しい public な関数、クラス、メソッドには型ヒントを付けます。
+- 例やサンプルコードは、クリーンなチェックアウトから実行できる状態に保ちます。
+- シークレット、資格情報、ローカル環境ファイル、生成されたキャッシュファイルはコミットしません。
 
-## Python conventions
+## Python 規約
 
-- Follow the Python version and tooling declared by the repository. If no project configuration exists yet, avoid adding version-specific syntax unless it is required by the task.
-- Add dependencies only when they are necessary. When adding one, declare it in the appropriate project file such as `pyproject.toml` or `requirements.txt`.
-- Prefer standard library modules when they are sufficient.
-- Keep functions focused and testable.
-- Use explicit error handling; do not hide failures with broad `except` blocks or silent fallbacks.
+- リポジトリで宣言されている Python バージョンとツールに従います。まだプロジェクト設定がない場合は、タスクで必要な場合を除き、特定バージョン専用の構文を追加しません。
+- 依存関係は必要な場合だけ追加します。追加する場合は、`pyproject.toml` や `requirements.txt` など適切なプロジェクトファイルに宣言します。
+- 標準ライブラリで十分な場合は、標準ライブラリを優先します。
+- 関数は責務を絞り、テストしやすく保ちます。
+- エラー処理は明示的に行います。広い `except` ブロックや暗黙のフォールバックで失敗を隠さないでください。
 
-## Tests and validation
+## テストと検証
 
-- Add or update tests when changing behavior.
-- Run the most relevant existing tests or checks after code changes.
-- If no test framework exists yet, use targeted validation such as running the changed script or `python -m compileall` on affected Python files.
+- 挙動を変更する場合は、テストを追加または更新します。
+- コード変更後は、最も関連する既存テストやチェックを実行します。
+- テストフレームワークがまだない場合は、変更したスクリプトの実行や、影響を受ける Python ファイルに対する `python -m compileall` など、対象を絞った検証を行います。
 
-## Documentation
+## ドキュメント
 
-- Update `README.md` or nearby documentation when adding setup steps, commands, dependencies, or user-facing behavior.
-- Keep documentation concise and practical.
+- セットアップ手順、コマンド、依存関係、ユーザーから見える挙動を追加する場合は、`README.md` または近くのドキュメントを更新します。
+- ドキュメントは簡潔で実用的に保ちます。
